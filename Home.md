@@ -44,10 +44,12 @@ trigger.sh config.txt armed
 <td>bowtie2.sh <td> RUNMAPPINGBOWTIE2 <td> mapping with bowtie2 <td></tr><tr>
 <td>rrbsmap.sh <td> RUNMAPPINGRRBS <td> mapping of rrbs reads (in progress)<td></tr><tr>
 <td>reCalAln.sh <td> RUNREALRECAL2 <td> realignment and recalibration of bam files <td> </tr><tr>
+<td>reCalAln2.sh <td> RUNREALRECAL3 <td> realignment and recalibration of bam files (gatk 2.5) <td> </tr><tr>
 <td>annotateBam.sh  <td> RUNANNOTATINGBAM <td> Annotate bam file <td></tr><tr>
 <td>gatkDOC.sh <td> DEPTHOFCOVERAGE2 <td> GATK depth of coverage analysis <td> </tr><tr>
 <td>samSNPs.sh samSNPscollect <td> RUNSAMVAR <td> Variant calling with samtools <td> </tr><tr>
 <td>gatkSNPs.sh <td> RUNVARCALLS <td>  Variant calling with GATK <td></tr><tr>
+<td>gatkSNPs2.sh <td> RUNVARCALLS3 <td>  Variant calling with GATK (gatk 2.5) <td></tr><tr>
 <td>annovar.sh <td> RUNANNOTATION <td> Annotate Variants with annovar <td></tr><tr>
 <td>customplex.sh <td> RUNCUSTOMPLEX <td> custom multiplex <td></tr><tr>
 <td>header.sh <td> <td> Header file with modules/paths to programs<td></tr><tr>
