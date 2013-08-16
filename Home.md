@@ -9,7 +9,7 @@ I propose a centralized system within CSIRO that is flexible to cater for differ
 ###Crowd-sourcing not Wheel-reinvention
 Academic tools will remain the methods of choice for [cutting-edge data analysis](http://precedings.nature.com/documents/6107/version/1), however, most do not comply with even very basic software-development practice (i.e. poor documentation,  lack of legacy –support), which makes setting-up and maintenance time consuming. 
 A similar issue applies to reference data sets, which need to be downloaded and often filtered and converted into a usable format.  
-Summarizing quality control and data yield in a meaningful way remains an labour intensive expert task. 
+Summarizing quality control and data yield in a meaningful way remains a labour intensive expert task. 
 Rather than individually battling these issues, a more efficient way would be to have a centralized system set up that is collectively maintained by the researchers who are using the system. 
 Benefits would be:
 * Sharing modular methods/scripts for data analysis and summary 
