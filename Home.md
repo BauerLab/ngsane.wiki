@@ -23,6 +23,8 @@ Benefits would be:
 
 ## Detailed Steps
 
+For detailed information see [Setup Guide](wiki/How-to-setup-ngsane) and [User Guide](wiki/How-to-use-ngsane).
+
 * Prepare config.txt file to specify what needs to be done in a project
 * Start Trigger Pipelines and the different advanced production informatics tasks. <pre> trigger.sh config.txt armed </pre>
 * Generate Project Card <pre> trigger.sh config.txt html </pre>
