@@ -1,0 +1,92 @@
+NGSANE is a lightweight framework designed for the use within a High Performance Compute (HPC) cluster environment. While it can be used on a desktop machine the effort to setup and compile the different bioinformatics software suites provides the best payoff on a big HPC cluster.
+NGSANE has been tested on CentOS release 6.2 on a 1300 CPU cluster.
+
+***
+## Pre-requisites:
+
+Depending on the use case the following software and data sets have to be installed before using ngsane:
+
+1. bioinformatics software for NGS processing
+2. reference and annotation data (e.g. reference genomes)
+3. module - command interface to the Modules package (optional)
+
+### 1. bioinformatics software
+
+Different pipelines in NGSANE leverage different software packages. These packages need to be compiled on the target system prior to using the NGSANE framework. A list of software required for the different pipelines is shown below.
+ 
+### 2. reference and annotation data
+
+Reference genomes and annotation data are usually shared between users/research groups and should be put at a place that is accessible to anybody.
+[Illumina iGenomes](http://support.illumina.com/sequencing/sequencing_software/igenome.ilmn) are a ready-To-Use Reference Sequences and Annotations files for various model organisms.
+
+### 3. modules
+
+The [modules package](http://modules.sourceforge.net/) makes dynamic modification of the user's environment easy. It is recommended to create module files for any bioinformatic software. 
+
+***
+
+## Configuration
+
+NGSANE needs to know, which software (modules) to use for the different pipelines. In the _conf/sample_header.sh_ script can be used as a template to specify a default set of software for any given pipeline.
+
+1. copy the _conf/sample_header.sh_ to _conf/header.sh_
+2. fill in the module to use for each pipeline
+3. adjust the default resources for each pipeline as required.
+
+***
+
+## Pipelines
+
+The lists the software required to run pipelines in NGSANE. NGSANE has been tested with the indicated versions. Other versions may work as well. 
+
+### Library Quality controls
+
+* fastqc v0.10.1 - http://www.bioinformatics.babraham.ac.uk/projects/fastqc/
+
+### Read trimming & grooming
+
+* cutadapt v1.2.1 - https://code.google.com/p/cutadapt/
+* trim-galore v0.2.8 - http://www.bioinformatics.babraham.ac.uk/projects/trim_galore/
+* trimmomatic v0.30 - http://www.usadellab.org/cms/index.php?page=trimmomatic
+
+### Read mapping
+
+* bowtie v1.0.0 - http://bowtie-bio.sourceforge.net/index.shtml
+* bowtie v2.1.0 - http://bowtie-bio.sourceforge.net/bowtie2/index.shtml
+* bwa v0.7.4 - http://bio-bwa.sourceforge.net/
+
+### Gene expression with reference
+
+* Tophat v2.0.9 http://tophat.cbcb.umd.edu/ + cufflinks v2.1.1 - http://cufflinks.cbcb.umd.edu/
+    - Eigen v3.1.3 - http://eigen.tuxfamily.org/
+    - RNA-seQC v1.1.7 - http://www.broadinstitute.org/cancer/cga/rna-seqc
+    - HTseq v0.5.4p3 - http://www-huber.embl.de/users/anders/HTSeq/doc/overview.html
+
+### ChIP-seq
+
+* peakranger v1.16 - http://ranger.sourceforge.net/
+* homer v4.2 - http://biowhat.ucsd.edu/homer/index.html
+* meme-chip v4.9.0 - http://meme.nbcr.net/
+
+### HiC
+
+* hiclib - https://bitbucket.org/mirnylab/hiclib
+* hicup v0.3.0 - http://www.bioinformatics.babraham.ac.uk/projects/hicup/
+* homer v4.2 - http://biowhat.ucsd.edu/homer/index.html
+
+### Miscellaneous (used by many pipelines)
+
+* Java v1.7.0 - http://www.java.com
+* Python v2.7.3 - http://www.python.org/
+* samtools v0.1.19 - http://samtools.sourceforge.net/
+* igvtools v2.3.5 - http://www.broadinstitute.org/igv/igvtools
+* picard v1.91 - http://picard.sourceforge.net/
+* bedtools v2.17.0 - https://code.google.com/p/bedtools/
+* samstat v1.08 - http://samstat.sourceforge.net/
+* ucsc-utils v283 - http://genome.ucsc.edu/util.html
+* R v3.0.0 - http://www.r-project.org/
+* boost v1.53.0 - http://www.boost.org/
+* pigz v2.3 - http://zlib.net/pigz/
+* seqlogo v2.8.2 - http://weblogo.berkeley.edu/
+* ImageMagick v6.8.5 - http://www.imagemagick.org/script/index.php
+* Prince v9.0r2 - http://www.princexml.com/
