@@ -137,6 +137,10 @@ Jobnumber 290243
 Jobnumber 290244
 </code></pre>
 
+5. Once the calculation finished the project will contain a folder called _Brain_ with the results. Log files are placed in qout.
+<pre><code>-bash-4.1$ ls
+Brain  configs  fastq  igv.log  qout  tmp
+</code></pre>
 ## Generate Project Card
 
 Once the job finished you can create a summary html file by executing the trigger with the html parameter
