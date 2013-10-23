@@ -1,3 +1,7 @@
+Pages:
+[Setup Guide](wiki/How-to-setup-ngsane) 
+[User Guide](wiki/How-to-use-ngsane)
+
 # Advanced Production Informatics
 
 
