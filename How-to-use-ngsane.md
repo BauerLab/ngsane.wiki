@@ -159,6 +159,26 @@ QC - bowtie
 >>>>> enddate Wed Oct 23 11:18:09 EST 2013
 </code></pre>
 The Summary.html file will be available from the project folder.
-<pre><code>-bash-4.1$ ls
-Brain  configs  fastq  igv.log  qout  Summary.html  tmp
+<pre><code>-bash-4.1$ tree  .
+.
+├── Brain
+│   └── bowtie
+│       ├── CTCF_chr16.asd.bam.dummy
+│       └── Input_chr16.asd.bam.dummy
+├── configs
+│   └── bowtie_config.txt
+├── fastq
+│   └── Brain
+│       ├── CTCF_chr16_R1.fq.gz
+│       └── Input_chr16_R1.fq.gz
+├── igv.log
+├── qout
+│   └── bowtie
+│       ├── Brain_CTCF_chr16.out
+│       ├── Brain_Input_chr16.out
+│       └── job.20131023.log
+├── Summary.html
+└── tmp
+    ├── qsub_1310231110_E9Jnl6Wbb.tmp
+    └── qsub_1310231110_GPDqSsWkN.tmp
 </code></pre>
