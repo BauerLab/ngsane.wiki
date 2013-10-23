@@ -29,7 +29,6 @@ cd configs
 2. get the sampleConfig files from the folder NGSANE has been installed 
 <pre><code>-bash-4.1$ cp $NGSANE_BASE/sampleConfigs/bowtie_config.txt .</code></pre>
 3. Adjust the config file as of the comments within the file. In the example I will run bowtie on the two paired libraries in the _Brain_ folder. Also the read identifiers and fastq suffix is adjusted accordingly.
-
 <pre><code>#####################################
 # Resources
 #####################################
