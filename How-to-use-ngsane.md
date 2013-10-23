@@ -20,15 +20,26 @@ CTCF_chr16_R1.fq.gz  Input_chr16_R1.fq.gz
 3. return to the project folder 
 <pre><code>-bash-4.1$ cd ..</code></pre>
 
+The folder structure would now look like this:
+<pre><code>-bash-4.1$ tree  .
+.
+├── configs
+│   └── bowtie_config.txt
+├── fastq
+│   └── Brain
+│       ├── CTCF_chr16_R1.fq.gz
+│       └── Input_chr16_R1.fq.gz
+</code></pre>
+
 ### Customise the config file(s) for the pipelines of interest
 
 1. create a folder for the configuration files and change directory
 <pre><code>-bash-4.1$ mkdir configs
 cd configs
 </code></pre>
-2. get the sampleConfig files from the folder NGSANE has been installed 
+2. get the sampleConfig files from the folder NGSANE has been installed (you may want to define an environment variable like NGSANE_BASE if not already present in your system).
 <pre><code>-bash-4.1$ cp $NGSANE_BASE/sampleConfigs/bowtie_config.txt .</code></pre>
-3. Adjust the config file as of the comments within the file. In the example I will run bowtie on the two paired libraries in the _Brain_ folder. Also the read identifiers and fastq suffix is adjusted accordingly.
+3. Adjust the config file as of the comments within the file. In the example I run bowtie on the two libraries in the _Brain_ folder. Also the read identifiers and fastq suffix is adjusted accordingly.
 
 <pre><code>#####################################
 # Resources
@@ -138,8 +149,48 @@ Jobnumber 290244
 </code></pre>
 
 5. Once the calculation finished the project will contain a folder called _Brain_ with the results. Log files are placed in qout.
-<pre><code>-bash-4.1$ ls
-Brain  configs  fastq  igv.log  qout  tmp
+<pre><code>-bash-4.1$ ├── Brain
+│   └── bowtie
+│       ├── CTCF_chr16.asd.bam
+│       ├── CTCF_chr16.asd.bam.bai
+│       ├── CTCF_chr16.asd.bam.cov.tdf
+│       ├── CTCF_chr16.asd.bam.html
+│       ├── CTCF_chr16.asd.bam.stats
+│       ├── Input_chr16.asd.bam
+│       ├── Input_chr16.asd.bam.bai
+│       ├── Input_chr16.asd.bam.cov.tdf
+│       ├── Input_chr16.asd.bam.html
+│       ├── Input_chr16.asd.bam.stats
+│       └── metrices
+│           ├── CTCF_chr16.asd.bam.alignment_summary_metrics
+│           ├── CTCF_chr16.asd.bam.dupl
+│           ├── CTCF_chr16.asd.bam.quality_by_cycle.jpg
+│           ├── CTCF_chr16.asd.bam.quality_by_cycle_metrics
+│           ├── CTCF_chr16.asd.bam.quality_by_cycle.pdf
+│           ├── CTCF_chr16.asd.bam.quality_distribution.jpg
+│           ├── CTCF_chr16.asd.bam.quality_distribution_metrics
+│           ├── CTCF_chr16.asd.bam.quality_distribution.pdf
+│           ├── Input_chr16.asd.bam.alignment_summary_metrics
+│           ├── Input_chr16.asd.bam.dupl
+│           ├── Input_chr16.asd.bam.quality_by_cycle.jpg
+│           ├── Input_chr16.asd.bam.quality_by_cycle_metrics
+│           ├── Input_chr16.asd.bam.quality_by_cycle.pdf
+│           ├── Input_chr16.asd.bam.quality_distribution.jpg
+│           ├── Input_chr16.asd.bam.quality_distribution_metrics
+│           └── Input_chr16.asd.bam.quality_distribution.pdf
+├── configs
+│   └── bowtie_config.txt
+├── fastq
+│   └── Brain
+│       ├── CTCF_chr16_R1.fq.gz
+│       └── Input_chr16_R1.fq.gz
+├── igv.log
+├── qout
+│   └── bowtie
+│       ├── Brain_CTCF_chr16.out
+│       ├── Brain_Input_chr16.out
+│       └── job.20131023.log
+└── tmp
 </code></pre>
 ## Generate Project Card
 
@@ -159,12 +210,37 @@ QC - bowtie
 >>>>> enddate Wed Oct 23 11:18:09 EST 2013
 </code></pre>
 The Summary.html file will be available from the project folder.
-<pre><code>-bash-4.1$ tree  .
+<pre><code>-bash-4.1$ tree .
 .
 ├── Brain
 │   └── bowtie
-│       ├── CTCF_chr16.asd.bam.dummy
-│       └── Input_chr16.asd.bam.dummy
+│       ├── CTCF_chr16.asd.bam
+│       ├── CTCF_chr16.asd.bam.bai
+│       ├── CTCF_chr16.asd.bam.cov.tdf
+│       ├── CTCF_chr16.asd.bam.html
+│       ├── CTCF_chr16.asd.bam.stats
+│       ├── Input_chr16.asd.bam
+│       ├── Input_chr16.asd.bam.bai
+│       ├── Input_chr16.asd.bam.cov.tdf
+│       ├── Input_chr16.asd.bam.html
+│       ├── Input_chr16.asd.bam.stats
+│       └── metrices
+│           ├── CTCF_chr16.asd.bam.alignment_summary_metrics
+│           ├── CTCF_chr16.asd.bam.dupl
+│           ├── CTCF_chr16.asd.bam.quality_by_cycle.jpg
+│           ├── CTCF_chr16.asd.bam.quality_by_cycle_metrics
+│           ├── CTCF_chr16.asd.bam.quality_by_cycle.pdf
+│           ├── CTCF_chr16.asd.bam.quality_distribution.jpg
+│           ├── CTCF_chr16.asd.bam.quality_distribution_metrics
+│           ├── CTCF_chr16.asd.bam.quality_distribution.pdf
+│           ├── Input_chr16.asd.bam.alignment_summary_metrics
+│           ├── Input_chr16.asd.bam.dupl
+│           ├── Input_chr16.asd.bam.quality_by_cycle.jpg
+│           ├── Input_chr16.asd.bam.quality_by_cycle_metrics
+│           ├── Input_chr16.asd.bam.quality_by_cycle.pdf
+│           ├── Input_chr16.asd.bam.quality_distribution.jpg
+│           ├── Input_chr16.asd.bam.quality_distribution_metrics
+│           └── Input_chr16.asd.bam.quality_distribution.pdf
 ├── configs
 │   └── bowtie_config.txt
 ├── fastq
@@ -179,6 +255,4 @@ The Summary.html file will be available from the project folder.
 │       └── job.20131023.log
 ├── Summary.html
 └── tmp
-    ├── qsub_1310231110_E9Jnl6Wbb.tmp
-    └── qsub_1310231110_GPDqSsWkN.tmp
 </code></pre>
