@@ -78,8 +78,6 @@ READONE="_R1"
 READTWO=
 
 # reference genome, 
-# e.g. /share/ClusterShare/biodata/contrib/genomeIndices_garvan/iGenomes/Homo_sapiens/UCSC/hg19/Sequence/BowtieIndex/genome.fa
-# or   ${NGSANE_REFERENCE}/b37/human_g1k_v37.fasta
 FASTA=/share/ClusterShare/biodata/contrib/genomeIndices_garvan/iGenomes/Homo_sapiens/UCSC/hg19/Sequence/BowtieIndex/genome.fa
 
 # library tags
@@ -92,11 +90,9 @@ PLATFORM="Illumina"
 #********************
 
 # FASTQ encoding (Phred score), leave empty to detect automatically
-# e.g. "--phred33-quals", "--phred64-quals"
 FASTQ_PHRED=
 
 # additional bowtie parameters
-# e.g. "-v 3 -m 1 --tryhard --best --strata --time"
 BOWTIEADDPARAM="-v 3 -m 1 --tryhard --best --strata --time"
 </code></pre>
 
