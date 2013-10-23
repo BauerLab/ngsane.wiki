@@ -2,7 +2,7 @@ Processing NGS data with NGSANE takes only a couple of simple steps assuming the
 
 ### Create a project 
 
-1. Create a folder for your project (Sandbox_ngd1 in this example)
+1. Create a folder for your project (_test_project_ in this example)
 <pre><code>-bash-4.1$ mkdir test_project/
 cd test_project/</code></pre>
 2. Create a folder for the raw fastq data. This folder must be named _fastq_ 
