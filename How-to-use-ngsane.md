@@ -157,7 +157,7 @@ Jobnumber 290243
 Jobnumber 290244
 </code></pre>
 
-5. Once the calculation finished the project will contain a folder called _Brain_ with the results. Log files are placed in qout.
+5. Once the calculation finished the project will contain a folder called _Brain_ with the results, especially the *a*ligned, *s*orted and *d*uplicate marked bam files. Log files are placed in qout.
 <pre><code>-bash-4.1$ ├── Brain
 │   └── bowtie
 │       ├── CTCF_chr16.asd.bam
