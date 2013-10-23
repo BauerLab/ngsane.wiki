@@ -23,8 +23,6 @@ CTCF_chr16_R1.fq.gz  Input_chr16_R1.fq.gz
 The folder structure would now look like this:
 <pre><code>-bash-4.1$ tree  .
 .
-├── configs
-│   └── bowtie_config.txt
 ├── fastq
 │   └── Brain
 │       ├── CTCF_chr16_R1.fq.gz
@@ -100,6 +98,17 @@ FASTQ_PHRED=
 # additional bowtie parameters
 # e.g. "-v 3 -m 1 --tryhard --best --strata --time"
 BOWTIEADDPARAM="-v 3 -m 1 --tryhard --best --strata --time"
+</code></pre>
+
+The folder structure would now look like this:
+<pre><code>-bash-4.1$ tree  .
+.
+├── configs
+│   └── bowtie_config.txt
+├── fastq
+│   └── Brain
+│       ├── CTCF_chr16_R1.fq.gz
+│       └── Input_chr16_R1.fq.gz
 </code></pre>
 
 ## How to submit a job using NGSANE
