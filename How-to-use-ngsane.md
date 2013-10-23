@@ -155,3 +155,6 @@ QC - bowtie
 >>>>> enddate Wed Oct 23 11:18:09 EST 2013
 </code></pre>
 The Summary.html file will be available from the project folder.
+<pre><code>-bash-4.1$ ls
+Brain  configs  fastq  igv.log  qout  Summary.html  tmp
+</code></pre>
