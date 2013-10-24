@@ -42,6 +42,7 @@ The lists the software required to run pipelines in NGSANE. NGSANE has been test
 ### Library Quality controls
 
 * fastqc v0.10.1 - http://www.bioinformatics.babraham.ac.uk/projects/fastqc/
+* FastQ Screen v0.4.1 - http://www.bioinformatics.babraham.ac.uk/projects/fastq_screen/ 
 
 ### Read trimming & grooming
 
@@ -50,7 +51,7 @@ The lists the software required to run pipelines in NGSANE. NGSANE has been test
 * trimmomatic v0.30 - http://www.usadellab.org/cms/index.php?page=trimmomatic
 
 ### Read error correction
-* Blue - http://www.bioinformatics.csiro.au/blue/
+* Blue v1.0.1 - http://www.bioinformatics.csiro.au/blue/
 
 ### Read mapping
 
@@ -68,6 +69,7 @@ The lists the software required to run pipelines in NGSANE. NGSANE has been test
 ### ChIP-seq
 
 * peakranger v1.16 - http://ranger.sourceforge.net/
+* macs2 v2.0.10 - https://github.com/taoliu/MACS/
 * homer v4.2 - http://biowhat.ucsd.edu/homer/index.html
 * meme-chip v4.9.0 - http://meme.nbcr.net/
 
@@ -92,4 +94,3 @@ The lists the software required to run pipelines in NGSANE. NGSANE has been test
 * pigz v2.3 - http://zlib.net/pigz/
 * seqlogo v2.8.2 - http://weblogo.berkeley.edu/
 * ImageMagick v6.8.5 - http://www.imagemagick.org/script/index.php
-* Prince v9.0r2 - http://www.princexml.com/
