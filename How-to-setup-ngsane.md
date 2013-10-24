@@ -49,6 +49,9 @@ The lists the software required to run pipelines in NGSANE. NGSANE has been test
 * trim-galore v0.2.8 - http://www.bioinformatics.babraham.ac.uk/projects/trim_galore/
 * trimmomatic v0.30 - http://www.usadellab.org/cms/index.php?page=trimmomatic
 
+### Read error correction
+* Blue - http://www.bioinformatics.csiro.au/blue/
+
 ### Read mapping
 
 * bowtie v1.0.0 - http://bowtie-bio.sourceforge.net/index.shtml
