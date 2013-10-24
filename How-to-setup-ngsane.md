@@ -66,6 +66,10 @@ The lists the software required to run pipelines in NGSANE. NGSANE has been test
     - RNA-seQC v1.1.7 - http://www.broadinstitute.org/cancer/cga/rna-seqc
     - HTseq v0.5.4p3 - http://www-huber.embl.de/users/anders/HTSeq/doc/overview.html
 
+### Gene expression without reference
+
+* Trinity (2013-02-25) - http://trinityrnaseq.sourceforge.net/
+
 ### ChIP-seq
 
 * peakranger v1.16 - http://ranger.sourceforge.net/
