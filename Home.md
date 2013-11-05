@@ -1,6 +1,7 @@
 Pages:
-[Setup Guide](wiki/How-to-setup-ngsane) 
-[User Guide](wiki/How-to-use-ngsane)
+* [Setup Guide](wiki/How-to-setup-ngsane) 
+* [User Guide](wiki/How-to-use-ngsane)
+* [User Guide](wiki/How-to-make-a-mod)
 
 # Advanced Production Informatics
 
@@ -39,31 +40,3 @@ trigger.sh config.txt armed
 </pre>
 * Jobs can be run directly and not qsubmitted with (e.g. for testing)
 <pre> trigger.sh config.txt direct </pre>
-
-## Implemented capabilities
-
-<table><tr>
-<td>scripts <td> Flag <td> Task <td></tr><tr>
-<td>fastQC.sh <td> RUNFASTQC <td> fastqc <td></tr><tr>
-<td>bwa.sh <td> RUNMAPPINGBWA2 <td> mapping with BWA <td></tr><tr>
-<td>tophatcuff.sh <td> RUNTOPHATCUFF2 <td> mapping with tophat and cufflinks <td> </tr><tr>
-<td>bowtie2.sh <td> RUNMAPPINGBOWTIE2 <td> mapping with bowtie2 <td></tr><tr>
-<td>rrbsmap.sh <td> RUNMAPPINGRRBS <td> mapping of rrbs reads (in progress)<td></tr><tr>
-<td>reCalAln.sh <td> RUNREALRECAL2 <td> realignment and recalibration of bam files <td> </tr><tr>
-<td>reCalAln2.sh <td> RUNREALRECAL3 <td> realignment and recalibration of bam files (gatk 2.5) <td> </tr><tr>
-<td>annotateBam.sh  <td> RUNANNOTATINGBAM <td> Annotate bam file <td></tr><tr>
-<td>gatkDOC.sh <td> DEPTHOFCOVERAGE2 <td> GATK depth of coverage analysis <td> </tr><tr>
-<td>samSNPs.sh samSNPscollect <td> RUNSAMVAR <td> Variant calling with samtools <td> </tr><tr>
-<td>gatkSNPs.sh <td> RUNVARCALLS <td>  Variant calling with GATK <td></tr><tr>
-<td>gatkSNPs2.sh <td> RUNVARCALLS3 <td>  Variant calling with GATK (gatk 2.5) <td></tr><tr>
-<td>annovar.sh <td> RUNANNOTATION <td> Annotate Variants with annovar <td></tr><tr>
-<td>customplex.sh <td> RUNCUSTOMPLEX <td> custom multiplex <td></tr><tr>
-<td>header.sh <td> <td> Header file with modules/paths to programs<td></tr><tr>
-<td>pbsTemp.sh <td> <td> submission template <td></tr><tr>
-<td>QC.sh <td> <td> quality control template <td></tr><tr>
-<td>makeSummary.sh <td>  <td> summary <td></tr><tr>
-<td>trigger.sh <td>  <td> submission script <td></tr><tr>
-<td>downsample.sh <td> RUNDOWNSAMPLING <td> Downsample to have even coverage <td>
-</tr>
-</table>
-
