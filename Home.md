@@ -1,7 +1,7 @@
 Pages:
 * [Setup Guide](wiki/How-to-setup-ngsane) 
 * [User Guide](wiki/How-to-use-ngsane)
-* [User Guide](wiki/How-to-make-a-mod)
+* [Developer Guide](wiki/How-to-make-a-mod)
 
 # Advanced Production Informatics
 
