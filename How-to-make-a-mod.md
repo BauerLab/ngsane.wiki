@@ -1,4 +1,4 @@
-Adding a new task/mod to NGSANE requires three steps:
+Adding a new task/mod to NGSANE requires the following steps:
 
 ### Write the shell script.
 
