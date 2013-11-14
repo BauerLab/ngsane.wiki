@@ -1,5 +1,9 @@
 NGSANE is a lightweight framework designed for the use within a High Performance Compute (HPC) cluster environment. While it can be used on a desktop machine the effort to setup and compile the different bioinformatics software suites provides the best payoff on a big HPC cluster.
-NGSANE has been tested on CentOS release 6.2 on a 1300 CPU cluster.
+NGSANE has been tested on 
+* CentOS release 6.2 on a 1300 CPU cluster
+* SuSE Linux Enterprise Server 11.2 on a 1752 core cluster (48GB-92GB memory nodes) 
+* SuSE Linux Enterprise Server 11.2 on a SGI UV1000 large shared memory multiprocessor 512 virtual CPU (64GB memory per node)
+* your system?
 
 ***
 ## Pre-requisites:
