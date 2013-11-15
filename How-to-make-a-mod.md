@@ -2,7 +2,7 @@ Adding a new task/mod to NGSANE requires the following steps:
 
 ### Write the shell script.
 
-1. There is a shell script template in the mods folder that provides a skeleton. Copy or rename the _template.sh to YourNewTask.sh.
+1. There is a [shell script template](../blob/master/mods/_template.sh) in the mods folder that provides a skeleton. Copy or rename the _template.sh to YourNewTask.sh.
 2. Open YourNewTask.sh with a text editor. Follow the **TODO** comments and populate your new task scripts. Have a look at existing tasks in the mod folder if you need inspiration. 
 
 ### Register the new task in the trigger.sh
@@ -93,7 +93,7 @@ MODULE_BOWTIE="${NG_BOWTIE} ${NG_JAVA} ${NG_SAMTOOLS} ${NG_IGVTOOLS} ${NG_R} ${N
 
 In order to allow other users to use your new task script without having to study your shell script (although they ought to) create a sample configuration script specifying all variables that need to be specified.
 
-1. There is a template_config file in the sampleConfigs folder that provides a skeleton. Copy or rename the _template.sh to YourNewTask_config.txt.
+1. There is a [template_config](../blob/master/sampleConfigs/_template_config.txt) file in the sampleConfigs folder that provides a skeleton. Copy or rename the _template.sh to YourNewTask_config.txt.
 2. Open YourNewTask_config.txt with a text editor and populate it with mandatory and optional variables that you access in your YourNewTask.sh script.
 
 Voilà, the new task should now be accessible from the trigger.sh
