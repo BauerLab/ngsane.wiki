@@ -87,6 +87,11 @@ The lists the software required to run pipelines in NGSANE. NGSANE has been test
 * homer v4.2 - http://biowhat.ucsd.edu/homer/index.html
 * meme-chip v4.9.0 - http://meme.nbcr.net/
 
+### Variant calling and filtering
+
+* samtools v0.1.19 - http://samtools.sourceforge.net/
+* GATK v2.5 - http://www.broadinstitute.org/gatk/
+
 ### HiC
 
 * hiclib - https://bitbucket.org/mirnylab/hiclib
@@ -97,7 +102,6 @@ The lists the software required to run pipelines in NGSANE. NGSANE has been test
 
 * Java v1.7.0 - http://www.java.com
 * Python v2.7.3 - http://www.python.org/
-* samtools v0.1.19 - http://samtools.sourceforge.net/
 * igvtools v2.3.5 - http://www.broadinstitute.org/igv/igvtools
 * picard v1.91 - http://picard.sourceforge.net/
 * bedtools v2.17.0 - https://code.google.com/p/bedtools/
