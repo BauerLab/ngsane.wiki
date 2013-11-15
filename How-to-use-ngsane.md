@@ -261,3 +261,9 @@ The Summary.html file will be available from the project folder.
 ├── Summary.html
 └── tmp
 </code></pre>
+
+Live project cards can be viewed here:
+
+* [SummaryCHIPSEQ.html](http://www.hpsc.csiro.au/users/bau04c/datahome/Sandbox/smokebox_ngsane/smokebox/result/SummaryCHIPSEQ.html)
+* [SummaryVARCALLS.html](http://www.hpsc.csiro.au/users/bau04c/datahome/Sandbox/smokebox_ngsane/smokebox/result/SummaryVARCALLS.html)
+* [SummaryTOPHATCUFFHTSEQ.html](http://www.hpsc.csiro.au/users/bau04c/datahome/Sandbox/smokebox_ngsane/smokebox/result/SummaryTOPHATCUFFHTSEQ.html)
