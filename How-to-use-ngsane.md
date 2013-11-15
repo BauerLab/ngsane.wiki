@@ -1,4 +1,4 @@
-Processing NGS data with NGSANE takes only a couple of simple steps assuming the framework has been [set up](wiki/How-to-setup-ngsane) properly.
+Processing NGS data with NGSANE takes only a couple of simple steps assuming the framework has been [set up](How-to-setup-ngsane) properly.
 
 ### Create a project 
 
