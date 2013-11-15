@@ -8,4 +8,4 @@ To double-check how it is used check back with the actual module file e.g. [bowt
 ```
 RUN_COMMAND="$ZCAT $f | bowtie $RG $BOWTIEADDPARAM $FASTQ_PHRED --threads $CPU_BOWTIE --un $OUTDIR/${n/%$READONE.$FASTQ/.$UNM.fq} --max $OUTDIR/${n/%$READONE.$FASTQ/.$MUL.fq} --sam $BOWTIE_OPTIONS ${FASTA/.${FASTASUFFIX}/} - $OUTDIR/${n/%$READONE.$FASTQ/.$ALN.sam}"
 ```
-(at this line)[at https://github.com/BauerLab/ngsane/blob/master/mods/bowtie.sh#L208]
+[at this line](at https://github.com/BauerLab/ngsane/blob/master/mods/bowtie.sh#L208)
