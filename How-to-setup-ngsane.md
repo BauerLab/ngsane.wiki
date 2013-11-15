@@ -26,7 +26,7 @@ You need to arrange everything in a common folder, e.g. like so
 ```
 user@host:/iGenomes/UCSC_hg19/Homo_sapiens/UCSC/hg19> for i in $(ls */*/genome.* */WholeGenomeFasta/genome.dict ); do ln -sf $i $(basename $i) ; done
 ```
-However, other annotations are required for specific analysis tasks (e.g. bam annotation), see the [example annotation](http://www.hpsc.csiro.au/users/bau04c/datahome/Sandbox/smokebox_ngsane/smokebox/referenceData.tgz) in the sandbox for details. 
+However, other annotations are required for specific analysis tasks (e.g. bam annotation), see the [example annotation from the smokebox](https://github.com/BauerLab/ngsane/wiki/How-to-setup-ngsane#test-ngsane-by-running-the-smokebox). 
 
 
 ### 3. modules
@@ -123,6 +123,7 @@ bin  fastq  makefile  result
 ```
 * download the [reference data](http://www.hpsc.csiro.au/users/bau04c/datahome/Sandbox/smokebox_ngsane/smokebox/referenceData.tgz) and untar it
 ```
+> mkdir referenceData && cd referenceData
 > tar -xvzf referenceData.tgz)
 > ls
 bin fastq  makefile  referenceData  result
