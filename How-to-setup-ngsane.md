@@ -16,12 +16,18 @@ Depending on the use case the following software and data sets have to be instal
 
 ### 1. bioinformatics software
 
-Different pipelines in NGSANE leverage different software packages. These packages need to be compiled on the target system prior to using the NGSANE framework. A list of software required for the different pipelines is shown below.
+Different pipelines in NGSANE leverage different software packages. These packages need to be compiled on the target system prior to using the NGSANE framework. A list of software required for the different pipelines is shown below. An example of how to install the necessary software under Ubuntu is in the [install-script](../blob/master/doc/installation/setup).
  
 ### 2. reference and annotation data
 
 Reference genomes and annotation data are usually shared between users/research groups and should be put at a place that is accessible to anybody.
 [Illumina iGenomes](http://support.illumina.com/sequencing/sequencing_software/igenome.ilmn) are a ready-To-Use Reference Sequences and Annotations files for various model organisms.
+You need to arrange everything in a common folder, e.g. like so
+```
+user@host:/iGenomes/UCSC_hg19/Homo_sapiens/UCSC/hg19> for i in $(ls */*/genome.* */WholeGenomeFasta/genome.dict ); do ln -sf $i $(basename $i) ; done
+ ```
+However, other annotations are required for specific analysis tasks (e.g. bam annotation), see the [example annotation](http://www.hpsc.csiro.au/users/bau04c/datahome/Sandbox/smokebox_ngsane/smokebox/referenceData.tgz) in the sandbox for details. 
+
 
 ### 3. modules
 
