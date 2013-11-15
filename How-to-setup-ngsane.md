@@ -25,7 +25,7 @@ Reference genomes and annotation data are usually shared between users/research 
 You need to arrange everything in a common folder, e.g. like so
 ```
 user@host:/iGenomes/UCSC_hg19/Homo_sapiens/UCSC/hg19> for i in $(ls */*/genome.* */WholeGenomeFasta/genome.dict ); do ln -sf $i $(basename $i) ; done
- ```
+```
 However, other annotations are required for specific analysis tasks (e.g. bam annotation), see the [example annotation](http://www.hpsc.csiro.au/users/bau04c/datahome/Sandbox/smokebox_ngsane/smokebox/referenceData.tgz) in the sandbox for details. 
 
 
@@ -112,3 +112,24 @@ The lists the software required to run pipelines in NGSANE. NGSANE has been test
 * pigz v2.3 - http://zlib.net/pigz/
 * seqlogo v2.8.2 - http://weblogo.berkeley.edu/
 * ImageMagick v6.8.5 - http://www.imagemagick.org/script/index.php
+
+## Test NGSANE by running the smokebox
+
+* go to the smokebox in the NGSANE folder 
+```
+cd <ngsane_root>/smokebox
+> ls 
+bin  fastq  makefile  result
+```
+* download the [reference data](http://www.hpsc.csiro.au/users/bau04c/datahome/Sandbox/smokebox_ngsane/smokebox/referenceData.tgz) and untar it
+```
+> tar -xvzf referenceData.tgz)
+> ls
+bin fastq  makefile  referenceData  result
+```
+* have the the NGSANE version you want to test in the path e.g. 
+`module load ngsane/0.0.2_p2`
+* run make to start all available analysis in the smokebox
+`make`
+* once all jobs have finished (check with `qstat`)
+`make test`
