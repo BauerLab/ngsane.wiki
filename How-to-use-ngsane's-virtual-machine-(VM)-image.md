@@ -21,3 +21,40 @@ Running the image in the cloud will only give you access to NGSANE 'direct' func
 ### Option 3: Run image on a Virtual Cloud
 
 This option will enable you to test NGSANE's full functionality (direct as well as qsub). You have to have an amazon account and you may be charged for AWS usage. While you can test NGSANE on the toy data, you also have everything at your disposal to run NGSANE on your real data. 
+
+Steps 
+* Install MIT's [starcluster](http://star.mit.edu/cluster/)
+`easy_install StarCluster`
+or
+`pip install StarCluster` 
+* Setup your ~/.starcluster/config as described in the [tutorial](http://star.mit.edu/cluster/docs/latest/quickstart.html) 
+* You need to change the region as our image is currently located in Sydney (or you transfer it to your location).
+```
+AWS_REGION_NAME = ap-southeast-2
+AWS_REGION_HOST = ec2.ap-southeast-2.amazonaws.com
+```
+* Specify the image [ami-a90a9693]() and the node-type (for real production you might want to go to a [larger node](http://aws.amazon.com/ec2/instance-types/))
+```
+NODE_IMAGE_ID = ami-a90a9693
+NODE_INSTANCE_TYPE =  t1.micro
+```
+* Specify how many nodes you want to spin up (again for real production you need more)
+```
+CLUSTER_SIZE = 2
+```
+* start the cluster and once started login
+```
+ starcluster start mycluster
+ starcluster sshmaster mycluster
+```
+* You now can start using NGSANE as described on the [usage-page](How-to-use-ngsane). E.g. try running NGSANE's smokebox (as [explained](How-to-setup-ngsane#test-ngsane-by-running-the-smokebox)), which already contains toy-data and the toy-reference-set
+```
+module load ngsane
+cd /packages/ngsane/0.2.0_p2/smokebox
+make
+```
+* terminate the cluster so you are not charged anymore
+```
+starcluster terminate mycluster
+```
+
