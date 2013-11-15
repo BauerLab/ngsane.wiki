@@ -26,9 +26,9 @@ Benefits would be:
 ![submit jobs](https://github.com/allPowerde/ngsane/raw/master/doc/images/overview.jpg) ![result](https://github.com/allPowerde/ngsane/raw/master/doc/images/projectCard.jpg)
 
 
-## Detailed Steps
+## Quickstart
 
-For detailed information see [Setup Guide](wiki/How-to-setup-ngsane) and [User Guide](wiki/How-to-use-ngsane).
+For detailed information see [Setup Guide](How-to-setup-ngsane) and [User Guide](How-to-use-ngsane).
 
 * Prepare config.txt file to specify what needs to be done in a project
 * Start Trigger Pipelines and the different advanced production informatics tasks. <pre> trigger.sh config.txt armed </pre>
