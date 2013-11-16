@@ -8,7 +8,7 @@ Adding a new task/mod to NGSANE requires the following steps:
 ### Register the new task in the trigger.sh
 
 1. Open the bin/trigger.sh script
-2. Add a section for your new task at the end of the trigger.sh script. Make sure to specify the file suffix of the input files in the -e option (INPUT_FILE_SUFFIX). NGSANE uses this patterns to automatically detect the samples/libraries for processing.
+2. Add a section for your new task at the end of the trigger.sh script. Make sure to specify the file suffix of the input files in the -e option (INPUT_FILE_SUFFIX). The suffix should be customisable in the corresponding configuration script for your task. NGSANE uses this patterns to automatically detect the samples/libraries for processing.
 <pre><code>
 ################################################################################
 #   yourNewTask
