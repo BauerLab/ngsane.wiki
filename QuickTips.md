@@ -2,7 +2,7 @@
 All supported tools have a file in the [sampleConfig directory](../blob/master/sampleConfigs). Browse through there to search for the tool you want to run, then copy the sampleConfig to your project to [get started](How-to-use-ngsane).
 
 ### How can I use an optional parameter for a program call
-All third-party tools have a <tool>ADDPARAM variable, as described in the sample config files. Simply define the optional parameters in your project's config file. e.g. `BOWTIEADDPARAM="-v 3 -m 1 --tryhard --best --strata --time"`.
+Calls of third-party tools have a <tool>ADDPARAM variable, as described in the sample config files. Simply define the optional parameters in your project's config file. e.g. `BOWTIEADDPARAM="-v 3 -m 1 --tryhard --best --strata --time"`.
 To double-check how it is used check back with the actual module file e.g. [bowtie.sh](../blob/master/mods/bowtie.sh) to see where the $BOWTIEADDPARAM is incorporated. 
 
 ```
