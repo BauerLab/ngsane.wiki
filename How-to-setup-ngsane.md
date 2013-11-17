@@ -130,7 +130,7 @@ The lists the software required to run pipelines in NGSANE. NGSANE has been test
 <pre><code>-bash-4.1$ module load ngsane
 </code></pre>
 
-4 if you are on a **hpc (qsub)** run make to submit available analysis in the smokebox
+4. if you are on a **hpc (qsub)** run make to submit available analysis in the smokebox
 <pre><code>-bash-4.1$ make
 </code></pre>
 if you are on a **local machine** run make with the `direct` parameter to execute everything sequentially (this may take a while).
