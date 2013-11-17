@@ -11,7 +11,17 @@ QUEUEWAIT=" -W depend=afterok:"                   # PBS
 QUEUEWAITSEP=":"
 #QUEUEWAIT=" -hold_jid "                          # SGE
 #QUEUEWAITSEP=","
+#QUEUEPARENV="smp"
 ```
+If you are using SGE you also need to find out about the parallel environment setup on your system
+<pre><code>-bash-4.1$ qconf -spl
+orte
+</pre></code>
+so you need to change
+```
+QUEUEPARENV="orte"
+```
+
 ## Customization
 Customization is generally achieved by modifying the `QSUBEXTRA` parameter in the project's config file. Which is handed to `qsub` as `$SADDITIONAL` in [jobSubmission.sh](../blob/master/core/jobSubmission.sh) via [prepareJobSubmission.sh](https://github.com/BauerLab/ngsane/blob/master/core/prepareJobSubmission.sh).
 
