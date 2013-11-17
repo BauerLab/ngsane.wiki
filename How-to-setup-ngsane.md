@@ -115,27 +115,29 @@ The lists the software required to run pipelines in NGSANE. NGSANE has been test
 
 ## Test NGSANE by running the smokebox
 
-* go to the smokebox in the NGSANE folder 
+1. go to the smokebox in the NGSANE folder 
 <pre><code>-bash-4.1$ cd $ngsane_root/smokebox
 -bash-4.1$ tree  .
 </code></pre>
 
-* download the [reference data](http://www.hpsc.csiro.au/users/bau04c/datahome/Sandbox/smokebox_ngsane/smokebox/referenceData.tgz) and untar it
+2. download the [reference data](http://www.hpsc.csiro.au/users/bau04c/datahome/Sandbox/smokebox_ngsane/smokebox/referenceData.tgz) and untar it
 <pre><code>-bash-4.1$ mkdir referenceData && cd referenceData
 -bash-4.1$ tar -xvzf referenceData.tgz)
 -bash-4.1$ tree  .
 </code></pre>
 
-* have the the NGSANE version you want to test in the path e.g. 
+3. have the the NGSANE version you want to test in the path e.g. 
 <pre><code>-bash-4.1$ module load ngsane
 </code></pre>
-* if you are on a **hpc (qsub)** run make to submit available analysis in the smokebox
+
+4 if you are on a **hpc (qsub)** run make to submit available analysis in the smokebox
 <pre><code>-bash-4.1$ make
 </code></pre>
-* if you are on a **local machine** run make with the `direct` parameter to execute everything sequentially (this may take a while).
+if you are on a **local machine** run make with the `direct` parameter to execute everything sequentially (this may take a while).
 <pre><code>-bash-4.1$ make SB_MODE="direct"
 </code></pre>
-* once all jobs have finished (check with `qstat`)
+
+5. once all jobs have finished (check with `qstat`)
 <pre><code>-bash-4.1$ make test
 PASS result/diffCHIPSEQ.txt
 PASS result/diffTOPHATCUFFHTSEQ.txt
