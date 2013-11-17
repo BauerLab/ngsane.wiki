@@ -1,4 +1,4 @@
-Processing NGS data with NGSANE takes only a couple of simple steps assuming the framework has been [set up](How-to-setup-ngsane) properly.
+Processing NGS data with NGSANE takes only a couple of simple steps assuming the framework has been [set up](How-to-setup-ngsane) properly or you are working from our [Virtual Machine image](How-to-use-the-virtual-machine). Please also see the smokebox for a [ready-to-test-setup](How-to-setup-ngsane#test-ngsane-by-running-the-smokebox) of all analysis currently supported, however, note that every module is self-encapsulated and only needs the programs defined by the `MODULE_<TASK>` as defined in the [sample_header.sh](../blob/master/conf/sample_header.sh).
 
 ### Create a project 
 
