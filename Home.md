@@ -1,7 +1,11 @@
 Pages:
 * [Setup Guide](wiki/How-to-setup-ngsane) 
 * [User Guide](wiki/How-to-use-ngsane)
+** [NGSANE's Virtual Machine](wiki/How-to-use-ngsane%27s-virtual-machine-(VM)-image)
+** [HPC Customization](wiki/HPC-Customization)
 * [Developer Guide](wiki/How-to-make-a-mod)
+* [Quick Tips](https://github.com/BauerLab/ngsane/wiki/QuickTips)
+
 
 # Advanced Production Informatics
 
