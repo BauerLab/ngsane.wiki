@@ -152,7 +152,7 @@ Jobnumber 290243
 [ JOB]  /share/ClusterShare/software/contrib/gi/ngsane/0.2.0/mods/bowtie.sh -k /home/fabbus/test_project/configs/bowtie_config.txt -f /home/fabbus/test_project/fastq/Brain/Input_chr16_R1.fq.gz -o /home/fabbus/test_project/Brain/bowtie --rgsi Brain
 Jobnumber 290244
 </code></pre>
-Note, you can run NGSANE two other modes `debug` and `direct`. **Debug** will execute the analysis task (here bowtie.sh) directly on the headnode instead of submitting it as a job and will write the output direct to stdout (the screen) -- this is recommended if you just want to know whether the tasks run in principle. **Direct** also will execute the scripts on the headnode but will direct the output to the logfiles (as also done by qsub) -- this is generally not recommended unless you do not have access to a hpc-cluster.  
+Note, you can run NGSANE two other modes than `armed`: `debug` and `direct`. **Debug** will execute the analysis task (here bowtie.sh) directly on the headnode instead of submitting it as a job and will write the output direct to stdout (the screen) -- this is recommended if you just want to know whether the tasks run in principle. **Direct** also will execute the scripts on the headnode but will direct the output to the logfiles (as also done by qsub) -- this is generally not recommended unless you do not have access to a hpc-cluster.  
 
 5. Once the calculation finished the project will contain a folder called _Brain_ with the results, especially the *a*ligned, *s*orted and *d*uplicate marked bam files. Log files are placed in qout.
 <pre><code>-bash-4.1$ ├── Brain
