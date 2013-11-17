@@ -129,8 +129,10 @@ bin  fastq  makefile  result
 bin fastq  makefile  referenceData  result
 ```
 * have the the NGSANE version you want to test in the path e.g. 
-`module load ngsane/0.0.2_p2`
-* run make to start all available analysis in the smokebox
-`make`
+```module load ngsane/0.0.2_p2```
+* if you are on a hpc (qsub) run make to submit available analysis in the smokebox
+```make```
+* if you are on a local machine run make with the `direct` parameter to execute everything sequentially (this may take a while).
+```make SB_MODE="direct"```
 * once all jobs have finished (check with `qstat`)
 `make test`
