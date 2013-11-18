@@ -8,11 +8,9 @@ Pages:
 
 # Advanced Production Informatics
 
-
 ### AIM: Reduce overhead of set-up and scripting for new projects
 The first steps of analysing sequencing data (2GS,NGS) has entered a transitional period where on one hand most analysis steps can be automated and standardized (pipeline), while on the other constantly evolving protocols and software updates makes maintaining these analysis pipelines labour intensive.  
-I propose a centralized system within CSIRO that is flexible to cater for different analyses while also being generic to efficiently disseminate labour intensive maintenance and extension amongst the user community. 
-
+NGSANE offers a highly flexible framework to cater for different analyses types on high-performance-compute (HPC) systems while also being generic enough to efficiently disseminate labour intensive maintenance and extension amongst the user community. 
 
 ###Crowd-sourcing not Wheel-reinvention
 Academic tools will remain the methods of choice for [cutting-edge data analysis](http://precedings.nature.com/documents/6107/version/1), however, most do not comply with even very basic software-development practice (i.e. poor documentation,  lack of legacy –support), which makes setting-up and maintenance time consuming. 
@@ -20,7 +18,8 @@ A similar issue applies to reference data sets, which need to be downloaded and 
 Summarizing quality control and data yield in a meaningful way remains a labour intensive expert task. 
 Rather than individually battling these issues, a more efficient way would be to have a centralized system set up that is collectively maintained by the researchers who are using the system. 
 Benefits would be:
-* Sharing modular methods/scripts for data analysis and summary 
+* Sharing modular methods/scripts for data analysis and summary
+* Optimized task-packaging for efficient HPC resource utilization
 * Ensuring consistency and reproducibility by keeping scripts separate from data
 * Benchmarking quality amongst other datasets within your organization
 * Enabling collaborative knowledge gain
