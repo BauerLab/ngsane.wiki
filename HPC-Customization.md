@@ -1,4 +1,6 @@
-NGSANE's main aim is to facilitate the submission of bioinformatics analysis tasks to a high-performance-compute-cluster (hpc). 
+NGSANE's main aim is to facilitate the submission of bioinformatics analysis tasks to a high-performance-compute-cluster (hpc). In its simplest form, the end user can execute bioinformatics analyses on very large datasets with a simple NGSANE command. The NGSANE framework is also highly customisable without the need to modify the underlying scripts, thus accommodating the needs of advanced users in an efficient manner.
+
+This section describes how to customise NGSANE's execution on various hpc platforms. 
 
 ## Setup the system
 NGSANE currently supports [Grid Engine](http://gridscheduler.sourceforge.net/) (SGE) and [Portable Batch System](http://en.wikipedia.org/wiki/Portable_Batch_System) (PBS). Which system is used must be defined in the conf/header.sh file (see [Setup guide](How-to-setup-ngsane#configuration))
