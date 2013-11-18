@@ -25,8 +25,14 @@ Benefits would be:
 * Enabling collaborative knowledge gain
 * Making developers’ expert knowledge available to users by enforcing scripts to have a self-contained quality control stage
 
-![submit jobs](https://github.com/allPowerde/ngsane/raw/master/doc/images/overview.jpg) ![result](https://github.com/allPowerde/ngsane/raw/master/doc/images/projectCard.jpg)
+![submit jobs](https://github.com/allPowerde/ngsane/raw/master/doc/images/overview.jpg) 
 
+**Fig.1**: Overview over NGSANE's functionality and structure. Each project (Input) has a project specific config file (**A**) holding the necessary customizations for the planned analysis tasks. Note, each project can have multiple config files for each analysis task. Distinct from the project is the NGSANE core, which contains the pan-project configuration file (header.sh **B**), defining program paths and system settings. Also in the core is the script that executes the analysis tasks (trigger.sh **C**) by submitting qsub-jobs to the HPC (red). The actual analysis scripts are located in /mods (green), which can be per-defined tasks, custom-user tasks, or pipeline-combos. After execution, the Output contains result files as well as a project-card (**E**) summarizing the program calls and results.
+
+
+![result](https://github.com/allPowerde/ngsane/raw/master/doc/images/projectCard.jpg)
+
+**Fig.2**: The figure shows NGSANE's project card (Fig.1 **E**). 
 
 ## Quickstart
 
