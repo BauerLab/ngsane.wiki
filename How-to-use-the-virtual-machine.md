@@ -104,8 +104,9 @@ PASS result/diffVARCALLS.txt
 </pre></code>
 You can view the created result file with a text based browser `lynx result/SummaryCHIPSEQ.html` (web service coming soon).
 
-10. Leave the cluster and terminate the cluster so you are not charged anymore
+10. Leave sgeadmin, leave the cluster and terminate the cluster so you are not charged anymore
 <pre><code>-bash-4.1$ exit
-starcluster terminate mycluster
+-bash-4.1$ exit
+-bash-4.1$ starcluster terminate mycluster
 </pre></code>
 
