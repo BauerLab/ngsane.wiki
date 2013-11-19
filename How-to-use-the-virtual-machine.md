@@ -71,8 +71,8 @@ Please submit bug reports to starcluster@mit.edu
 7. Test the cluster
 Write a test script, like so
 ```
-$!/bin/bash
-#$ -N testing
+#!/bin/bash
+#$ -N blast
 #$ -j y
 #$ -cwd
 
@@ -85,9 +85,10 @@ echo ">>>>> array ID ${SGE_TASK_ID}"
 echo ">>>>> $(which trigger.sh)"
 ```
 And run it
-<pre><code>-bash-4.1$ qsub -t 1-4 test.qsub
+<pre><code>-bash-4.1$ module load ngsane
+-bash-4.1$ qsub -V -t 1-4 test.qsub
 </pre></code>
-You should receive 4 `testing.*` output files, which should have both master and node001 as hostname and all should be able to print out the NGSANE path. 
+You should receive 4 `blast.*` output files, which should have both master and node001 as hostname and all should be able to print out the NGSANE path. 
 
 8. You now can start using NGSANE as described on the [usage-page](How-to-use-ngsane). E.g. try running NGSANE's smokebox (as [explained](How-to-setup-ngsane#test-ngsane-by-running-the-smokebox)), which already contains toy-data and the toy-reference-set
 <pre><code>-bash-4.1$ module load ngsane
