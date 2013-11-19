@@ -18,38 +18,93 @@ Steps:
 This option will enable you to test NGSANE's full functionality (direct as well as qsub). You have to have an Amazon AWS account and you may be charged for AWS usage. While you can test NGSANE on the toy data, you also have everything at your disposal to run NGSANE on your real data. 
 
 Steps 
-* Install MIT's [starcluster](http://star.mit.edu/cluster/)
+1. Install MIT's [starcluster](http://star.mit.edu/cluster/)
 `easy_install StarCluster`
 or
 `pip install StarCluster` 
-* Setup your ~/.starcluster/config as described in the [tutorial](http://star.mit.edu/cluster/docs/latest/quickstart.html) 
-* You need to change the region as our image is currently located in Sydney (or you transfer it to your location).
+
+2. Setup your ~/.starcluster/config as described in the [tutorial](http://star.mit.edu/cluster/docs/latest/quickstart.html) 
+
+3. You need to change the region as our image is currently located in Sydney (or you transfer it to your location).
 ```
 AWS_REGION_NAME = ap-southeast-2
 AWS_REGION_HOST = ec2.ap-southeast-2.amazonaws.com
 ```
-* Specify the image [ami-a90a9693]() and the node-type (for real production you will have to pick a [larger node](http://aws.amazon.com/ec2/instance-types/))
+
+4. Specify the image [ami-a90a9693]() and the node-type (for real production you will have to pick a [larger node](http://aws.amazon.com/ec2/instance-types/))
 ```
 NODE_IMAGE_ID = ami-a90a9693
 NODE_INSTANCE_TYPE =  t1.micro
 ```
-* Specify how many nodes you want to spin up (again for real production you need more)
+
+5. Specify how many nodes you want to spin up (again for real production you need more)
 ```
 CLUSTER_SIZE = 2
 ```
-* start the cluster and once started login
+
+6. start the cluster, which takes ~5min, and once started login and switch to the sgeadmin user
+<pre><code>-bash-4.1$ starcluster start mycluster
+-bash-4.1$ starcluster sshmaster mycluster
+-bash-4.1$ su - sgeadmin
+</pre></code>
+alternatively, since ti.micro is too small even for the toydata (JAVA's VM run with so little memory), you can start a [larger instance](http://aws.amazon.com/ec2/instance-types/) e.g. 
+
+| Instance_Family | Instance_Type | Processor_Arch | vCPU | ECU  | Memory (GiB) | Price |
+| ------------- |:-------------:| -----:| ------------- |:-------------:| -----:|  -----:|
+| General purpose | m1.large | 64-bit | 2 | 4 | 7.5  | 0.320 per Hour |
+| Memory optimized | m2.xlarge | 64-bit | 2 | 6.5 | 17.1 | 0.495 per Hour|
+| General purpose  | m1.xlarge | 64-bit | 4 | 8 | 15  | 0.640 per Hour |
+However, you do not have to accept these prices but bit on a shot-instance (idol threads). First find out how much a spot instance currently cost, double the average cost to avoid drop-out when spot-prices peak and then create the cluster, (Note, the master node is launched as an on-demand instance by default for stability)
+<pre><code>-bash-4.1$ starcluster spothistory -p m2.xlarge
+StarCluster - (http://star.mit.edu/cluster) (v. 0.94.2)
+Software Tools for Academics and Researchers (STAR)
+Please submit bug reports to starcluster@mit.edu
+\>\>\> Current price: $0.0590
+\>\>\> Max price: $1.0000
+\>\>\> Average price: $0.2586
+-bash-4.1$ starcluster start -b 0.40 -i m2.xlarge myspotcluster
+-bash-4.1$ starcluster sshmaster mycluster
+-bash-4.1$ su - sgeadmin
+</pre></code>
+
+## Use the cluster 
+7. Test the cluster
+Write a test script, like so
 ```
- starcluster start mycluster
- starcluster sshmaster mycluster
+$!/bin/bash
+#$ -N testing
+#$ -j y
+#$ -cwd
+
+echo ">>>>> test "
+echo ">>>>> startdate "`date`
+echo ">>>>> hostname "`hostname`
+echo ">>>>> job_name "$JOB_NAME
+echo ">>>>> job_id "$JOB_ID
+echo ">>>>> array ID ${SGE_TASK_ID}"
+echo ">>>>> $(which trigger.sh)"
 ```
-* You now can start using NGSANE as described on the [usage-page](How-to-use-ngsane). E.g. try running NGSANE's smokebox (as [explained](How-to-setup-ngsane#test-ngsane-by-running-the-smokebox)), which already contains toy-data and the toy-reference-set
-```
-module load ngsane
-cd /packages/ngsane/0.2.0_p2/smokebox
-make
-```
-* terminate the cluster so you are not charged anymore
-```
+And run it
+<pre><code>-bash-4.1$ qsub -t 1-4 test.qsub
+</pre></code>
+You should receive 4 `testing.*` output files, which should have both master and node001 as hostname and all should be able to print out the NGSANE path. 
+
+8. You now can start using NGSANE as described on the [usage-page](How-to-use-ngsane). E.g. try running NGSANE's smokebox (as [explained](How-to-setup-ngsane#test-ngsane-by-running-the-smokebox)), which already contains toy-data and the toy-reference-set
+<pre><code>-bash-4.1$ module load ngsane
+-bash-4.1$ cd /home/sgeadmin/smokebox
+-bash-4.1$ make
+</pre></code>
+
+9. Once done all jobs have finished (check with `qstat`; ca. 20 min) run test
+<pre><code>-bash-4.1$ make test
+PASS result/diffCHIPSEQ.txt
+PASS result/diffTOPHATCUFFHTSEQ.txt
+PASS result/diffVARCALLS.txt
+</pre></code>
+You can view the created result file with a text based browser `lynx result/SummaryCHIPSEQ.html` (web service coming soon).
+
+10. Leave the cluster and terminate the cluster so you are not charged anymore
+<pre><code>-bash-4.1$ exit
 starcluster terminate mycluster
-```
+</pre></code>
 
