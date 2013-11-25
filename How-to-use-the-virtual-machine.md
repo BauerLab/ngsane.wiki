@@ -110,3 +110,12 @@ You can view the created result file with a text based browser `lynx result/Summ
 -bash-4.1$ starcluster terminate mycluster
 </pre></code>
 
+## Make changes to the image
+
+To make changes to the image (e.g. install new programs) you just have to start a one-node instance of the AMI
+```
+starcluster start -o -s 1 -i t1.micro -n ami-18df4f22 imagehost
+starcluster sshmaster imagehost
+```
+please note that for some programs t1.micro has insufficient memory.
+
