@@ -119,3 +119,7 @@ starcluster sshmaster imagehost
 ```
 please note that for some programs t1.micro has insufficient memory.
 
+Once the changes to the image have been applied save the new image from the [Amazon Web Service Console](https://console.aws.amazon.com). Be patient as creating an image takes some time. Afterwards don't forget to terminate your cluster again:
+```
+starcluster terminate imagehost
+```
