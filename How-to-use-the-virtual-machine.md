@@ -63,7 +63,7 @@ Please submit bug reports to starcluster@mit.edu
 \>\>\> Max price: $1.0000
 \>\>\> Average price: $0.2586
 -bash-4.1$ starcluster start -b 0.40 -i m2.xlarge myspotcluster
--bash-4.1$ starcluster sshmaster mycluster
+-bash-4.1$ starcluster sshmaster myspotcluster
 -bash-4.1$ su - sgeadmin
 </pre></code>
 
