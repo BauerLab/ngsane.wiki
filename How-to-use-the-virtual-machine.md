@@ -3,6 +3,11 @@ A virtual machine is a great way for you to get started with NGSANE without havi
 * Option 1: Run image on VirtualBox on your desktop (free, no job scheduling, i.e. direct-mode only)
 * Option 2: Run image on a Virtual Cloud at Amazon EC2 (charge, full capabilities)
 
+
+![Ami to E2C](https://raw.github.com/BauerLab/ngsane/master/doc/images/EC2_Ami.jpg) 
+
+**Fig. 1** Overview of how the NGSANE AMI stored at Amazon can be deployed to a virtual cluster via MIT's starcluster framework 
+
 ### Option 1: Run image on VirtualBox locally
 
 This will allow to you test NGSANE free of charge. Since you will running the image locally rather than on a hpc-cluster you can run NGSANE jobs only sequentially in 'direct'-mode. 
