@@ -54,12 +54,12 @@ CLUSTER_SIZE = 2
 </pre></code>
 alternatively, since ti.micro is too small even for the toydata (JAVA's VM run with so little memory), you can start a [larger instance](http://aws.amazon.com/ec2/instance-types/) e.g. 
 
-| Instance_Family | Instance_Type | Processor_Arch | vCPU | ECU  | Memory (GiB) | Price* |
+| Instance_Family | Instance_Type | Processor_Arch | vCPU | ECU  | Memory (GiB) | Price in AUD^ |
 | ------------- |:-------------:| -----:| ------------- |:-------------:| -----:|  -----:|
 | General purpose | m1.large | 64-bit | 2 | 4 | 7.5  | 0.320 per Hour |
 | Memory optimized | m2.xlarge | 64-bit | 2 | 6.5 | 17.1 | 0.495 per Hour|
 | General purpose  | m1.xlarge | 64-bit | 4 | 8 | 15  | 0.640 per Hour |
-* see Amazon pricing for current rates
+^ see Amazon pricing for current rates
 
 However, you do not have to accept these prices but bit on a shot-instance (idol threads). First find out how much a spot instance currently cost, double the average cost to avoid drop-out when spot-prices peak and then create the cluster, (Note, the master node is launched as an on-demand instance by default for stability)
 <pre><code>-bash-4.1$ starcluster spothistory -p m2.xlarge
