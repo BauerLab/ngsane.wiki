@@ -1,4 +1,5 @@
-Pages:
+![CSIRO](https://github.com/BauerLab/ngsane/raw/master/doc/images/Logo-CSIRO.png)
+![Garvan](https://github.com/BauerLab/ngsane/raw/master/doc/images/Logo-Garvan.png)
 * [Setup Guide](wiki/How-to-setup-ngsane) 
 * [User Guide](wiki/How-to-use-ngsane)
   * [NGSANE's Virtual Machine](wiki/How-to-use-the-virtual-machine)
@@ -9,7 +10,7 @@ Pages:
 # Advanced Production Informatics
 
 ### AIM: Reduce overhead of set-up and scripting for new projects
-The first steps of analysing sequencing data (2GS,NGS) has entered a transitional period where on one hand most analysis steps can be automated and standardized (pipeline), while on the other constantly evolving protocols and software updates makes maintaining these analysis pipelines labour intensive.  
+The first steps of analysing sequencing data (2GS, NGS) has entered a transitional period where on one hand most analysis steps can be automated and standardized (pipeline), while on the other constantly evolving protocols and software updates makes maintaining these analysis pipelines labour intensive.  
 NGSANE offers a highly flexible framework to cater for different analyses types on high-performance-compute (HPC) systems while also being generic enough to efficiently disseminate labour intensive maintenance and extension amongst the user community. 
 
 ###Crowd-sourcing not Wheel-reinvention
@@ -38,7 +39,7 @@ For detailed information see [Setup Guide](wiki/How-to-setup-ngsane) and [User G
 
 * Prepare config.txt file to specify what needs to be done in a project
 * Start Trigger Pipelines and the different advanced production informatics tasks. <pre> trigger.sh config.txt armed </pre>
-* Generate Project Card <pre> trigger.sh config.txt html </pre>
+* Generate Project Card <pre> trigger.sh config.txt report </pre>
 * If rerun is necessary choose individual files to be rerun by 
 <pre> trigger.sh config.txt keep
 [delete all filenames in qout/<TASK>/runnow.txt that do not have to be rerun]
