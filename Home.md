@@ -6,7 +6,7 @@
   * [HPC Customization](wiki/HPC-Customization)
 * [Developer Guide](wiki/How-to-make-a-mod)
 * [Quick Tips](https://github.com/BauerLab/ngsane/wiki/QuickTips)
-* [Similar Projects](https://github.com/BauerLab/ngsane/wiki/SimilarProjects)
+* [Similar Projects](https://github.com/BauerLab/ngsane/wiki/Similar-Projects)
 
 # Advanced Production Informatics
 
