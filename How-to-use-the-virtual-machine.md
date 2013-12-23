@@ -1,3 +1,6 @@
+![CSIRO](https://github.com/BauerLab/ngsane/raw/master/doc/images/Logo-CSIRO.png)
+![Garvan](https://github.com/BauerLab/ngsane/raw/master/doc/images/Logo-Garvan.png)
+
 A virtual machine is a great way for you to get started with NGSANE without having to install large numbers of third-party programs yourself. We have created a virtual machine image with NGSANE as well as all the currently implemented NGS analysis programs (see [[How-to-setup-ngsane]])
 
 * Option 1: Run image on VirtualBox on your desktop (free, no job scheduling, i.e. direct-mode only)
