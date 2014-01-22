@@ -90,7 +90,7 @@ The lists the software required to run pipelines in NGSANE. NGSANE has been test
 ### Variant calling and filtering
 
 * samtools v0.1.19 - http://samtools.sourceforge.net/
-* GATK v2.5 - http://www.broadinstitute.org/gatk/
+* GATK v2.8.1 - http://www.broadinstitute.org/gatk/
 
 ### HiC
 
