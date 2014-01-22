@@ -57,7 +57,7 @@ The lists the software required to run pipelines in NGSANE. NGSANE has been test
 ### Read trimming & grooming
 
 * cutadapt v1.2.1 - https://code.google.com/p/cutadapt/
-* trim-galore v0.2.8 - http://www.bioinformatics.babraham.ac.uk/projects/trim_galore/
+* trim-galore v0.3.3 - http://www.bioinformatics.babraham.ac.uk/projects/trim_galore/
 * trimmomatic v0.30 - http://www.usadellab.org/cms/index.php?page=trimmomatic
 
 ### Read error correction
@@ -67,7 +67,7 @@ The lists the software required to run pipelines in NGSANE. NGSANE has been test
 
 * bowtie v1.0.0 - http://bowtie-bio.sourceforge.net/index.shtml
 * bowtie v2.1.0 - http://bowtie-bio.sourceforge.net/bowtie2/index.shtml
-* bwa v0.7.4 - http://bio-bwa.sourceforge.net/
+* bwa v0.7.5a - http://bio-bwa.sourceforge.net/
 
 ### Gene expression with reference
 
@@ -84,8 +84,8 @@ The lists the software required to run pipelines in NGSANE. NGSANE has been test
 
 * peakranger v1.16 - http://ranger.sourceforge.net/
 * macs2 v2.0.10 - https://github.com/taoliu/MACS/
-* homer v4.2 - http://biowhat.ucsd.edu/homer/index.html
-* meme-chip v4.9.0 - http://meme.nbcr.net/
+* homer v4.3 - http://biowhat.ucsd.edu/homer/index.html
+* meme-chip v4.9.1 - http://meme.nbcr.net/
 
 ### Variant calling and filtering
 
@@ -95,15 +95,15 @@ The lists the software required to run pipelines in NGSANE. NGSANE has been test
 ### HiC
 
 * hiclib - https://bitbucket.org/mirnylab/hiclib
-* hicup v0.3.0 - http://www.bioinformatics.babraham.ac.uk/projects/hicup/
-* homer v4.2 - http://biowhat.ucsd.edu/homer/index.html
+* hicup v0.4.2 - http://www.bioinformatics.babraham.ac.uk/projects/hicup/
+* homer v4.3 - http://biowhat.ucsd.edu/homer/index.html
 
 ### Miscellaneous (used by many pipelines)
 
 * Java v1.7.0 - http://www.java.com
 * Python v2.7.3 - http://www.python.org/
-* igvtools v2.3.5 - http://www.broadinstitute.org/igv/igvtools
-* picard v1.91 - http://picard.sourceforge.net/
+* igvtools v2.3.23 - http://www.broadinstitute.org/igv/igvtools
+* picard v1.103 - http://picard.sourceforge.net/
 * bedtools v2.17.0 - https://code.google.com/p/bedtools/
 * samstat v1.08 - http://samstat.sourceforge.net/
 * ucsc-utils v283 - http://genome.ucsc.edu/util.html
