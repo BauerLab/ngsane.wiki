@@ -91,6 +91,7 @@ The lists the software required to run pipelines in NGSANE. NGSANE has been test
 
 * samtools v0.1.19 - http://samtools.sourceforge.net/
 * GATK v2.8.1 - http://www.broadinstitute.org/gatk/
+* Pindel 0.2.5 - http://gmt.genome.wustl.edu/pindel/current/
 
 ### HiC
 
