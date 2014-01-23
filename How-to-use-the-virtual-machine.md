@@ -74,7 +74,7 @@ Please submit bug reports to starcluster@mit.edu
 \>\>\> Average price: $0.2586
 -bash-4.1$ starcluster start -b 0.40 -i m2.xlarge myspotcluster
 -bash-4.1$ starcluster sshmaster myspotcluster
--bash-4.1$ su - sgeadmin
+root@master:~# su - sgeadmin
 </pre></code>
 
 ## Use the cluster 
@@ -97,19 +97,19 @@ echo ">>>>> $(which trigger.sh)"
 </pre>
 
 And run it
-<pre><code>-bash-4.1$ module load ngsane
--bash-4.1$ qsub -V -t 1-4 test.qsub
+<pre><code>sgeadmin@master:~$ module load ngsane
+sgeadmin@master:~$ qsub -V -t 1-4 test.qsub
 </pre></code>
 You should receive 4 `blast.*` output files, which should have both master and node001 as hostname and all should be able to print out the NGSANE path. 
 
 8. You now can start using NGSANE as described on the [usage-page](How-to-use-ngsane). E.g. try running NGSANE's smokebox (as [explained](How-to-setup-ngsane#test-ngsane-by-running-the-smokebox)), which already contains toy-data and the toy-reference-set
-<pre><code>-bash-4.1$ module load ngsane
--bash-4.1$ cd /home/sgeadmin/smokebox
--bash-4.1$ make
+<pre><code>sgeadmin@master:~$  module load ngsane
+sgeadmin@master:~$  cd /home/sgeadmin/smokebox
+sgeadmin@master:~$  make
 </pre></code>
 
 9. Once done all jobs have finished (check with `qstat`; ca. 20 min) run test
-<pre><code>-bash-4.1$ make test
+<pre><code>sgeadmin@master:~$  make test
 PASS result/diffCHIPSEQ.txt
 PASS result/diffTOPHATCUFFHTSEQ.txt
 PASS result/diffVARCALLS.txt
@@ -117,8 +117,8 @@ PASS result/diffVARCALLS.txt
 You can view the created result file with a text based browser `lynx result/SummaryCHIPSEQ.html` (web service coming soon).
 
 10. Leave sgeadmin, leave the cluster and terminate the cluster so you are not charged anymore
-<pre><code>-bash-4.1$ exit
--bash-4.1$ exit
+<pre><code>sgeadmin@master:~$ exit
+root@master:~# exit
 -bash-4.1$ starcluster terminate mycluster
 </pre></code>
 
