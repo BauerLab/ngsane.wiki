@@ -78,9 +78,10 @@ Please submit bug reports to starcluster@mit.edu
 </pre></code>
 
 ## Use the cluster 
+
 7. Test the cluster
 Write a test script, like so
-```
+<pre>
 #!/bin/bash
 #$ -N blast
 #$ -j y
@@ -93,7 +94,8 @@ echo ">>>>> job_name "$JOB_NAME
 echo ">>>>> job_id "$JOB_ID
 echo ">>>>> array ID ${SGE_TASK_ID}"
 echo ">>>>> $(which trigger.sh)"
-```
+</pre>
+
 And run it
 <pre><code>-bash-4.1$ module load ngsane
 -bash-4.1$ qsub -V -t 1-4 test.qsub
