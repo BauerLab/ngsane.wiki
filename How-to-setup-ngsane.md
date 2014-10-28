@@ -49,9 +49,9 @@ NGSANE needs to know, which software (modules) to use for the different pipeline
 
 The lists the software required to run pipelines in NGSANE. NGSANE has been tested with the indicated versions. Other versions may work as well. See list of supported software for the different version of NGSANE.
 
-[Supported Software v0.5.x](Supported Software v0.4.x)
+[Supported Software NGSANE v0.5.x](Supported Software v0.5.x)
 
-[Supported Software v0.4.x](Supported Software v0.4.x)
+[Supported Software NGSANE v0.4.x](Supported Software v0.4.x)
 
 ## Test NGSANE by running the smokebox
 
