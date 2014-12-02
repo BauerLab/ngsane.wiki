@@ -1,6 +1,8 @@
 ![CSIRO](https://github.com/BauerLab/ngsane/raw/master/doc/images/Logo-CSIRO.png)
 ![Garvan](https://github.com/BauerLab/ngsane/raw/master/doc/images/Logo-Garvan.png)
 
+**Note: currently available AMI-image (up to NGSANE v0.5.0.1): ami-75721c4f**
+
 Processing genomic information at scale remains challenging due the large investment associated with compute hardware and IT personnel, which is a barrier to entry for small laboratories and difficult to maintain at peak times for larger institutes. This hampers the creation of time-reliable production informatics environments for clinical genomics. Commercial cloud computing frameworks, like Amazon Web Services (AWS) provide an economical alternative to in-house compute clusters as they allow outsourcing of computation to third-party providers, while retaining the software and compute flexibility. To cater for this resource-hungry, fast pace yet sensitive environment of personalized medicine we have created an Amazon Machine Image (AMI) for NGSANE.
 
 A virtual machine is a great way for you to get started with NGSANE without having to install large numbers of third-party programs yourself. We have created a virtual machine image with NGSANE as well as all the currently implemented NGS analysis programs (see [[How-to-setup-ngsane]])
