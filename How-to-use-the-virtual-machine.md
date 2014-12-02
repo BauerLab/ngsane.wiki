@@ -43,7 +43,7 @@ AWS_REGION_HOST = ec2.ap-southeast-2.amazonaws.com
 
 4. Specify the [ami image]() and the node-type (for real production you will have to pick a [larger node](http://aws.amazon.com/ec2/instance-types/))
 ```
-NODE_IMAGE_ID = ami-01d8413b
+NODE_IMAGE_ID = ami-75721c4f
 NODE_INSTANCE_TYPE =  t1.micro
 ```
 
