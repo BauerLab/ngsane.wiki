@@ -46,7 +46,7 @@
 
 ### HiC
 
-* hicup v0.5.2 - http://www.bioinformatics.babraham.ac.uk/projects/hicup/
+* HiCuP v0.5.2 - http://www.bioinformatics.babraham.ac.uk/projects/hicup/
 * HiCorrector v1.1 - http://zhoulab.usc.edu/Hi-Corrector/
 * TADbit v0.1 - https://github.com/3DGenomes/tadbit
 * homer v4.7 - http://biowhat.ucsd.edu/homer/index.html
