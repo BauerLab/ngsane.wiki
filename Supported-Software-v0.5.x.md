@@ -16,7 +16,7 @@
 ### Read mapping
 
 * bowtie v1.1.0 - http://bowtie-bio.sourceforge.net/index.shtml
-* bowtie v2.2.3 - http://bowtie-bio.sourceforge.net/bowtie2/index.shtml
+* bowtie v2.2.4 - http://bowtie-bio.sourceforge.net/bowtie2/index.shtml
 * bwa v0.7.10 - http://bio-bwa.sourceforge.net/
 
 ### Gene expression with reference
@@ -38,14 +38,15 @@
 
 ### Variant calling and filtering
 
-* samtools v1.1 - http://samtools.sourceforge.net/
+* samtools v1.2 - http://samtools.sourceforge.net/
 * GATK v2.8.1 - http://www.broadinstitute.org/gatk/
 * Pindel 0.2.5 - http://gmt.genome.wustl.edu/pindel/current/
 
 ### HiC
 
-* hiclib - https://bitbucket.org/mirnylab/hiclib
-* hicup v0.5.0 - http://www.bioinformatics.babraham.ac.uk/projects/hicup/
+* hicup v0.5.2 - http://www.bioinformatics.babraham.ac.uk/projects/hicup/
+* HiCorrector v1.1 - http://zhoulab.usc.edu/Hi-Corrector/
+* TADbit v0.1 - https://github.com/3DGenomes/tadbit
 * homer v4.7 - http://biowhat.ucsd.edu/homer/index.html
 
 ### Miscellaneous (used by many pipelines)
