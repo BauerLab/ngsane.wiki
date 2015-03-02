@@ -18,12 +18,14 @@
 * bowtie v1.1.0 - http://bowtie-bio.sourceforge.net/index.shtml
 * bowtie v2.2.4 - http://bowtie-bio.sourceforge.net/bowtie2/index.shtml
 * bwa v0.7.10 - http://bio-bwa.sourceforge.net/
+* mrsFast v3.3.6 - http://mrsfast.sourceforge.net/Home
 
 ### Gene expression with reference
 
 * Tophat v2.0.13 http://tophat.cbcb.umd.edu/ + cufflinks v2.1.1 - http://cufflinks.cbcb.umd.edu/
     - Eigen v3.1.3 - http://eigen.tuxfamily.org/
-    - HTseq v0.6.1p1 - http://www-huber.embl.de/users/anders/HTSeq/doc/overview.html
+* HTseq v0.6.1p1 - http://www-huber.embl.de/users/anders/HTSeq/doc/overview.html
+
 
 ### Gene expression without reference
 
